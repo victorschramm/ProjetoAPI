@@ -1,0 +1,29 @@
+### Criar produto (POST)
+POST http://localhost:3000/produtos
+Content-Type: application/json
+
+{
+  "nome": "Chinelo",
+  "preco" : "49.99",
+  "estoque" : "10"
+}
+
+### Listar produtos (GET)
+GET http://localhost:3000/produtos
+
+### Listar produtos por ID (GET)
+GET http://localhost:3000/produtos/2
+
+### ATUALIZAR produtos (PUT)
+PUT http://localhost:3000/produtos/2
+Content-Type: application/json
+
+{
+  "nome": "Caneta BIC",
+  "preco" : "2.99",
+  "estoque" : "28"
+}
+
+### DELETAR produtos (DELETE)
+DELETE http://localhost:3000/produtos/3
+
